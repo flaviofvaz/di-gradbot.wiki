@@ -1,3 +1,4 @@
+DI GRAD BOT
 ## Breve Descrição
 
 O **GradBot** é um sistema de *Retrieval-Augmented Generation* (RAG) projetado para atuar como um assistente virtual especializado em documentos regulatórios e acadêmicos.
